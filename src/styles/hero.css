@@ -1,0 +1,131 @@
+.hero {
+  position: relative;
+  display: grid;
+  height: 100svh;
+  min-height: 560px;
+  max-height: 1300px;
+  overflow: clip;
+  background: #6f9bac;
+}
+
+.hero-sky {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 100%;
+}
+
+/* Keeps white words readable when a bright cloud drifts by */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(rgb(16 66 92 / 0.5), rgb(16 66 92 / 0.34) 55%, transparent 80%);
+}
+
+.hero-words {
+  z-index: 2;
+  align-self: start;
+  justify-self: center;
+  margin-top: clamp(118px, 19svh, 220px);
+  padding: 0 var(--side);
+  color: #fff;
+  text-align: center;
+  pointer-events: none;
+}
+
+.hero h1 {
+  font-size: clamp(62px, min(10.4vw, 20svh), 210px);
+  letter-spacing: -0.045em;
+  line-height: 0.88;
+}
+
+.hero-line {
+  display: flex;
+  gap: 0.2em;
+  justify-content: center;
+}
+
+.hero-line span {
+  display: inline-block;
+}
+
+.hero-words p {
+  text-wrap: balance;
+  margin-top: clamp(18px, 3.4svh, 34px);
+  font-size: clamp(21px, 2vw, 32px);
+  font-weight: 700;
+}
+
+.hero .sticker {
+  position: absolute;
+  z-index: 3;
+  font-size: clamp(20px, 2vw, 31px);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.hero .sticker:active {
+  cursor: grabbing;
+}
+
+.sticker-1 {
+  top: 31%;
+  left: 4%;
+}
+
+.sticker-2 {
+  top: 20%;
+  right: 3%;
+}
+
+.sticker-3 {
+  top: 60%;
+  left: 7%;
+}
+
+.sticker-4 {
+  top: 54%;
+  right: 11%;
+}
+
+.hero-home {
+  z-index: 3;
+  align-self: end;
+  justify-self: center;
+  margin-bottom: 16svh;
+}
+
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: clamp(52px, 17.4vw, 150px);
+  }
+
+  .hero-words {
+    margin-top: clamp(112px, 17svh, 200px);
+  }
+
+  .sticker-1 {
+    top: 61%;
+    left: 5%;
+  }
+
+  .sticker-2 {
+    top: 69%;
+    right: 5%;
+  }
+
+  .sticker-3 {
+    top: 78%;
+    left: 6%;
+  }
+
+  .sticker-4 {
+    top: 87%;
+    right: 9%;
+  }
+}
