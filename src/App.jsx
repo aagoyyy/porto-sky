@@ -38,8 +38,8 @@ function App({ path }) {
       <Navbar />
       <main>
         <Hero lines={[`Hi, I’m ${firstName}.`, "Look up."]} text="I edit videos worth stopping the scroll for." show={setSlug} />
-        <Work slug={slug} setSlug={setSlug} />
         <About />
+        <Work slug={slug} setSlug={setSlug} />
         <Process />
         <Contact />
       </main>

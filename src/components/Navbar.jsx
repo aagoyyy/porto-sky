@@ -4,8 +4,8 @@ import { Menu, X } from "lucide-react";
 import { contact } from "../data/profile";
 
 const links = [
-  ["work", "Work"],
   ["about", "About"],
+  ["work", "Work"],
   ["process", "How I work"],
   ["contact", "Contact"],
 ];

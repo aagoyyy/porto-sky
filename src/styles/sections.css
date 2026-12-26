@@ -1,6 +1,7 @@
-/* The page is one day: noon at the washing line, then afternoon, sunset and
+/* The page is one day: a yellow morning, noon at the washing line, sunset and
    night. Each part of the day starts with a row of clouds. */
 .about,
+.work,
 .process,
 .contact {
   position: relative;
@@ -8,7 +9,7 @@
   background: var(--day);
 }
 
-:is(.about, .process, .contact)::before {
+:is(.about, .work, .process, .contact)::before {
   content: "";
   position: absolute;
   right: 0;
@@ -18,6 +19,10 @@
   background:
     radial-gradient(circle 72px at 50% 74px, var(--day) 97%, transparent) 0 0 / 132px 100% repeat-x,
     radial-gradient(circle 46px at 50% 66px, var(--day) 97%, transparent) 66px 0 / 132px 100% repeat-x;
+}
+
+.work {
+  background: linear-gradient(var(--day), #dff5f8);
 }
 
 /* ABOUT */

@@ -1,6 +1,6 @@
 # Porto Sky
 
-Portfolio of Yoga Imam Sumbadri, video editor. One page that runs through a day: a real sky, videos drying on a washing line at noon, notes about Yoga in the afternoon, a paper plane at sunset, and contact links under the stars. Built with React, Vite and Framer Motion.
+Portfolio of Yoga Imam Sumbadri, video editor. One page that runs through a day: a real sky, notes about Yoga in the morning, videos drying on a washing line at noon, a paper plane at sunset, and contact links under the stars. Built with React, Vite and Framer Motion.
 
 ## What moves
 

@@ -1,6 +1,6 @@
 .work {
   padding: clamp(112px, 8vw, 140px) 0 clamp(110px, 12vw, 190px);
-  background: linear-gradient(#9fdcef, #dff5f8);
+  --day: #9fdcef;
 }
 
 .work .section-top,
